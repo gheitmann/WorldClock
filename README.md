@@ -12,7 +12,7 @@ clocks for up to ten configurable locations, with date and UTC offset.
 - Optional seconds and date/UTC offset
 - Updates once per second
 - Settings in `MediaPortal.xml` under the `WorldClock` section
-- Backdrop and DefaultWideHD skins included
+- DefaultWideHD, Backdrop, Titan, Apollo and PureVisionHD skins included; a generic fallback covers all other installed skins (see `SKINNING.md`)
 
 ## Install
 
