@@ -16,6 +16,9 @@ clocks for up to ten configurable locations, with date and UTC offset.
 
 ## Install
 
+The release page provides an MPE1 (recommended) and a ZIP for manual installation.
+
+
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\WorldClock.dll` to
    `<MediaPortal>\plugins\windows\WorldClock.dll`.
