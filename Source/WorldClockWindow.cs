@@ -58,6 +58,17 @@ namespace WorldClock
         private void UpdateClocks()
         {
             DateTime utc = DateTime.UtcNow;
+            DateTime localNow = DateTime.Now;
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockDate", localNow.ToString("dddd, dd.MM.yyyy"));
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockTime", localNow.ToString(settings.Use24Hour ? "HH:mm:ss" : "hh:mm:ss tt"));
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockLocation", settings.Locations.Count > 0 ? settings.Locations[0].City : string.Empty);
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockWeekNumber", System.Globalization.CultureInfo.InvariantCulture.Calendar.GetWeekOfYear(localNow, System.Globalization.CalendarWeekRule.FirstFourDayWeek, DayOfWeek.Monday).ToString());
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockSunriseTime", string.Empty);
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockSunsetTime", string.Empty);
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockMoonPhase", string.Empty);
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockCoordinatesDegree", string.Empty);
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockDaylightStartDateTime", string.Empty);
+            GUIPropertyManager.SetProperty("#WorldClock.MainClockDaylightEndDateTime", string.Empty);
             StringBuilder text = new StringBuilder();
 
             foreach (ClockLocation location in settings.Locations)
@@ -84,7 +95,66 @@ namespace WorldClock
                 }
                 text.AppendLine(line);
             }
+            for (int i = 0; i < 10; i++)
+            {
+                string prefix = "#WorldClock.Clock" + (i + 1);
+                if (i < settings.Locations.Count)
+                {
+                    ClockLocation location = settings.Locations[i];
+                    try
+                    {
+                        TimeZoneInfo zone = TimeZoneInfo.FindSystemTimeZoneById(location.TimeZoneId);
+                        DateTime local = TimeZoneInfo.ConvertTimeFromUtc(utc, zone);
+                        GUIPropertyManager.SetProperty(prefix + ".City", location.City);
+                        GUIPropertyManager.SetProperty(prefix + ".Time", local.ToString(settings.Use24Hour ? "HH:mm:ss" : "hh:mm:ss tt"));
+                        GUIPropertyManager.SetProperty(prefix + ".Date", local.ToString("dddd, dd.MM.yyyy"));
+                        GUIPropertyManager.SetProperty(prefix + ".Offset", FormatOffset(zone.GetUtcOffset(utc)));
+                    }
+                    catch
+                    {
+                    }
+                }
+                else
+                {
+                    GUIPropertyManager.SetProperty(prefix + ".City", string.Empty);
+                    GUIPropertyManager.SetProperty(prefix + ".Time", string.Empty);
+                    GUIPropertyManager.SetProperty(prefix + ".Date", string.Empty);
+                    GUIPropertyManager.SetProperty(prefix + ".Offset", string.Empty);
+                }
+            }
 
+            for (int i = 0; i < 6; i++)
+            {
+                string prefix = "#WorldClock.AdditionalClock" + (i + 1);
+                int index = i + 1;
+                if (index < settings.Locations.Count)
+                {
+                    ClockLocation location = settings.Locations[index];
+                    try
+                    {
+                        TimeZoneInfo zone = TimeZoneInfo.FindSystemTimeZoneById(location.TimeZoneId);
+                        DateTime local = TimeZoneInfo.ConvertTimeFromUtc(utc, zone);
+                        GUIPropertyManager.SetProperty(prefix + "Enabled", "true");
+                        GUIPropertyManager.SetProperty(prefix + "Date", local.ToString("dddd, dd.MM.yyyy HH:mm"));
+                        GUIPropertyManager.SetProperty(prefix + "Location", location.City);
+                        GUIPropertyManager.SetProperty(prefix + "TimezoneDescription", zone.DisplayName);
+                    }
+                    catch
+                    {
+                        GUIPropertyManager.SetProperty(prefix + "Enabled", "false");
+                        GUIPropertyManager.SetProperty(prefix + "Date", string.Empty);
+                        GUIPropertyManager.SetProperty(prefix + "Location", string.Empty);
+                        GUIPropertyManager.SetProperty(prefix + "TimezoneDescription", string.Empty);
+                    }
+                }
+                else
+                {
+                    GUIPropertyManager.SetProperty(prefix + "Enabled", "false");
+                    GUIPropertyManager.SetProperty(prefix + "Date", string.Empty);
+                    GUIPropertyManager.SetProperty(prefix + "Location", string.Empty);
+                    GUIPropertyManager.SetProperty(prefix + "TimezoneDescription", string.Empty);
+                }
+            }
             if (clocksText != null)
             {
                 clocksText.Label = text.ToString();
