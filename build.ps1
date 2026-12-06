@@ -18,14 +18,18 @@ foreach ($file in @($core, $utils, $commonUtils, $dialogs)) {
 }
 if (-not (Test-Path $Output)) { New-Item -ItemType Directory -Path $Output | Out-Null }
 
+$version = "2.0.0"
 $dll = Join-Path $Output "WorldClock.dll"
 & $csc /nologo /target:library /platform:anycpu /optimize+ /warn:0 "/out:$dll" `
     "/reference:$core" "/reference:$utils" "/reference:$commonUtils" "/reference:$dialogs" `
     /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll `
     /reference:System.Windows.Forms.dll /reference:System.Xml.dll /reference:System.Xml.Linq.dll `
-        (Join-Path $source "WorldClockWindow.cs") `
+    (Join-Path $source "WorldClockWindow.cs") `
     (Join-Path $source "WorldClockSettings.cs") `
     (Join-Path $source "WorldClockSetupForm.cs") `
+    (Join-Path $source "ClockRenderer.cs") `
+    (Join-Path $source "Astronomy.cs") `
+    (Join-Path $source "ChimePlayer.cs") `
     (Join-Path $source "Properties\AssemblyInfo.cs")
 if ($LASTEXITCODE -ne 0) { throw "Compilation failed." }
 
@@ -42,11 +46,11 @@ Copy-Item (Join-Path $root "LICENSE") (Join-Path $stage "LICENSE")
 Copy-Item (Join-Path $source "*.cs") (Join-Path $stage "Source")
 Copy-Item (Join-Path $source "Properties\AssemblyInfo.cs") (Join-Path $stage "Source")
 
-$zip = Join-Path $Output "WorldClock-1.0.3-AnyCPU.zip"
+$zip = Join-Path $Output "WorldClock-$version-AnyCPU.zip"
 if (Test-Path $zip) { Remove-Item $zip -Force }
 Compress-Archive -Path (Join-Path $stage "*") -DestinationPath $zip -CompressionLevel Optimal
 $hash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
-"$hash  WorldClock-1.0.3-AnyCPU.zip" | Set-Content "$zip.sha256" -NoNewline
+"$hash  WorldClock-$version-AnyCPU.zip" | Set-Content "$zip.sha256" -NoNewline
 Write-Host "Built $dll"
 Write-Host "Packaged $zip"
 Write-Host "SHA256: $hash"
