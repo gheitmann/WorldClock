@@ -18,12 +18,14 @@ foreach ($file in @($core, $utils, $commonUtils, $dialogs)) {
 }
 if (-not (Test-Path $Output)) { New-Item -ItemType Directory -Path $Output | Out-Null }
 
-$version = "2.0.1"
+$version = "2.0.2"
 $dll = Join-Path $Output "WorldClock.dll"
 & $csc /nologo /target:library /platform:anycpu /optimize+ /warn:0 "/out:$dll" `
     "/reference:$core" "/reference:$utils" "/reference:$commonUtils" "/reference:$dialogs" `
     /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll `
     /reference:System.Windows.Forms.dll /reference:System.Xml.dll /reference:System.Xml.Linq.dll `
+    "/resource:$root\Resources\PluginIcon.png,WorldClock.PluginIcon.png" `
+    "/resource:$root\Resources\PluginIconDisabled.png,WorldClock.PluginIconDisabled.png" `
     (Join-Path $source "WorldClockWindow.cs") `
     (Join-Path $source "WorldClockSettings.cs") `
     (Join-Path $source "WorldClockSetupForm.cs") `

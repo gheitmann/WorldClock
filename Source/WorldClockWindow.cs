@@ -3,10 +3,12 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Globalization;
 using System.Text;
+using MediaPortal.Configuration;
 using MediaPortal.GUI.Library;
 
 namespace WorldClock
 {
+    [PluginIcons("WorldClock.PluginIcon.png", "WorldClock.PluginIconDisabled.png")]
     public class WorldClockWindow : GUIWindow, ISetupForm
     {
         private const int WindowId = 7978;
