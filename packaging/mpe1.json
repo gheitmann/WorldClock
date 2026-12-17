@@ -22,10 +22,6 @@
       "dest": "%Skin%\\Backdrop\\WorldClock.xml"
     },
     {
-      "local": "Skins/DefaultWideHD/WorldClock.xml",
-      "dest": "%Skin%\\DefaultWideHD\\WorldClock.xml"
-    },
-    {
       "local": "Skins/Titan/WorldClock.xml",
       "dest": "%Skin%\\Titan\\WorldClock.xml"
     },
@@ -34,32 +30,24 @@
       "dest": "%Skin%\\Apollo\\WorldClock.xml"
     },
     {
-      "local": "Skins/PureVisionHD 1080/WorldClock.xml",
-      "dest": "%Skin%\\PureVisionHD 1080\\WorldClock.xml"
-    },
-    {
-      "local": "Skins/PureVisionHD 1080 XMAS 2025/WorldClock.xml",
-      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2025\\WorldClock.xml"
-    },
-    {
       "local": "Skins/Generic/WorldClock.xml",
       "dest": "%Skin%\\[DEFAULT]\\WorldClock.xml",
       "type": "GenericSkinFile",
-      "param": "Backdrop,DefaultWideHD,Titan,Apollo,PureVisionHD 1080,PureVisionHD 1080 XMAS 2025",
+      "param": "Backdrop,Titan,Apollo",
       "update": "NeverOverwrite"
     },
     {
       "local": "Skins/Generic/Media/WorldClock_panel.png",
       "dest": "%Skin%\\[DEFAULT]\\Media\\WorldClock_panel.png",
       "type": "GenericSkinFile",
-      "param": "Backdrop,DefaultWideHD,Titan,Apollo,PureVisionHD 1080,PureVisionHD 1080 XMAS 2025",
+      "param": "Backdrop,Titan,Apollo",
       "update": "NeverOverwrite"
     },
     {
       "local": "Skins/Generic/Media/WorldClock_focus.png",
       "dest": "%Skin%\\[DEFAULT]\\Media\\WorldClock_focus.png",
       "type": "GenericSkinFile",
-      "param": "Backdrop,DefaultWideHD,Titan,Apollo,PureVisionHD 1080,PureVisionHD 1080 XMAS 2025",
+      "param": "Backdrop,Titan,Apollo",
       "update": "NeverOverwrite"
     }
   ]
