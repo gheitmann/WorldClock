@@ -1,5 +1,7 @@
 # World Clock for MediaPortal 1.39
 
+Per-skin layouts for all 26 selectable MediaPortal 1.39 skins are included.
+
 A clean-room AnyCPU world clock plugin for MediaPortal 1. It renders the clock
 faces itself, so the same plugin works with every skin that provides a
 `WorldClock.xml`. Seven face types, a main clock and up to six additional

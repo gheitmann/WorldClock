@@ -4,14 +4,14 @@
   "version": [
     2,
     0,
-    2,
+    3,
     0
   ],
   "author": "Backdrop project",
   "homepage": "https://github.com/gheitmann/WorldClock",
   "forum_page": "https://github.com/gheitmann/WorldClock",
   "description": "World clocks with seven faces, astronomy, profiles and chime.",
-  "release_date": "2026-12-16T00:00:00",
+  "release_date": "2026-12-23T00:00:00",
   "files": [
     {
       "local": "dist/WorldClock.dll",
@@ -48,6 +48,351 @@
       "dest": "%Skin%\\[DEFAULT]\\Media\\WorldClock_focus.png",
       "type": "GenericSkinFile",
       "param": "Backdrop,Titan,Apollo",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/WorldClock.xml",
+      "dest": "%Skin%\\aMPed\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\aMPed\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\aMPed\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/WorldClock.xml",
+      "dest": "%Skin%\\Ares\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Ares\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Ares\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/WorldClock.xml",
+      "dest": "%Skin%\\Athena\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Athena\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Athena\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/WorldClock.xml",
+      "dest": "%Skin%\\Avallanche\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Avallanche\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/WorldClock.xml",
+      "dest": "%Skin%\\Avalon\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Avalon\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Avalon\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/WorldClock.xml",
+      "dest": "%Skin%\\Black & White 1080\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/WorldClock.xml",
+      "dest": "%Skin%\\Black Glass\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Black Glass\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Black Glass\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/WorldClock.xml",
+      "dest": "%Skin%\\CLR\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\CLR\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\CLR\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/WorldClock.xml",
+      "dest": "%Skin%\\DefaultWideHD\\WorldClock.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/WorldClock.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/WorldClock.xml",
+      "dest": "%Skin%\\Frames\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Frames\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Frames\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/WorldClock.xml",
+      "dest": "%Skin%\\LCARS\\WorldClock.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\LCARS\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\LCARS\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/WorldClock.xml",
+      "dest": "%Skin%\\Maya\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Maya\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Maya\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/WorldClock.xml",
+      "dest": "%Skin%\\MayaHD\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\MayaHD\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\MayaHD\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/WorldClock.xml",
+      "dest": "%Skin%\\mustayaluca\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/WorldClock.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\WorldClock.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/WorldClock.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\WorldClock.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/WorldClock.xml",
+      "dest": "%Skin%\\Reflex\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Reflex\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Reflex\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/WorldClock.xml",
+      "dest": "%Skin%\\StreamedMP\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/WorldClock.xml",
+      "dest": "%Skin%\\TITANIUS\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/WorldClock.xml",
+      "dest": "%Skin%\\Xface\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Xface\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Xface\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/WorldClock.xml",
+      "dest": "%Skin%\\XFactor\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\XFactor\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\XFactor\\Media\\WorldClock_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/WorldClock.xml",
+      "dest": "%Skin%\\Xtreme\\WorldClock.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/WorldClock_focus.png",
+      "dest": "%Skin%\\Xtreme\\Media\\WorldClock_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/WorldClock_panel.png",
+      "dest": "%Skin%\\Xtreme\\Media\\WorldClock_panel.png",
       "update": "NeverOverwrite"
     }
   ]
