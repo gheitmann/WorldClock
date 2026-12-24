@@ -18,7 +18,7 @@ foreach ($file in @($core, $utils, $commonUtils, $dialogs)) {
 }
 if (-not (Test-Path $Output)) { New-Item -ItemType Directory -Path $Output | Out-Null }
 
-$version = "2.0.3"
+$version = "2.0.4"
 $dll = Join-Path $Output "WorldClock.dll"
 & $csc /nologo /target:library /platform:anycpu /optimize+ /warn:0 "/out:$dll" `
     "/reference:$core" "/reference:$utils" "/reference:$commonUtils" "/reference:$dialogs" `
@@ -38,10 +38,8 @@ if ($LASTEXITCODE -ne 0) { throw "Compilation failed." }
 $stage = Join-Path $Output "package"
 if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
 New-Item -ItemType Directory -Path (Join-Path $stage "Plugins\Windows") -Force | Out-Null
-New-Item -ItemType Directory -Path (Join-Path $stage "Skins") -Force | Out-Null
 New-Item -ItemType Directory -Path (Join-Path $stage "Source") -Force | Out-Null
 Copy-Item $dll (Join-Path $stage "Plugins\Windows\WorldClock.dll")
-Copy-Item (Join-Path $root "Skins\*") (Join-Path $stage "Skins") -Recurse -Force
 Copy-Item (Join-Path $root "README.md") (Join-Path $stage "README.md")
 Copy-Item (Join-Path $root "SKINNING.md") (Join-Path $stage "SKINNING.md")
 Copy-Item (Join-Path $root "LICENSE") (Join-Path $stage "LICENSE")

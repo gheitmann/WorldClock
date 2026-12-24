@@ -1,6 +1,6 @@
 # World Clock for MediaPortal 1.39
 
-Per-skin layouts for all 26 selectable MediaPortal 1.39 skins are included.
+Window layouts are maintained by the MediaPortal 1.39 skin projects; the plugin package ships no skin files.
 
 A clean-room AnyCPU world clock plugin for MediaPortal 1. It renders the clock
 faces itself, so the same plugin works with every skin that provides a
@@ -21,9 +21,8 @@ clocks, astronomy data, profiles and an hourly chime are included.
 - **Original properties:** `#WorldClock.MainClock*` and
   `#WorldClock.AdditionalClock1..6*` are populated exactly as the original
   WorldClock skin expects.
-- **Broad skin support:** DefaultWideHD, Backdrop, Titan, Apollo and
-  PureVisionHD 1080 (including XMAS) files are included; a generic fallback
-  covers every other installed skin.
+- **Broad skin support:** DefaultWideHD, Backdrop, Titan and the other
+  maintained MediaPortal 1.39 skins ship `WorldClock.xml` layouts.
 - Settings are stored in `MediaPortal.xml` under the `WorldClock` section as a
   base64-encoded XML document. Old 1.x settings are migrated automatically.
 
@@ -35,8 +34,8 @@ installation.
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\WorldClock.dll` to
    `<MediaPortal>\plugins\windows\WorldClock.dll`.
-3. Copy the matching `Skins\<skin>\WorldClock.xml` to
-   `<MediaPortal>\skin\<skin>\WorldClock.xml`.
+3. Use a skin that provides `WorldClock.xml` (Titan, DefaultWideHD and the
+   other maintained MediaPortal 1.39 skins do).
 4. Enable **World Clock** in the MediaPortal plugins list and open it from the
    home or plugins menu.
 
