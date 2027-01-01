@@ -1,5 +1,13 @@
 # World Clock for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/other/world-clock
+- Original author(s): Micropolis
+- Licence: No licence information was published in the original extension listing; the MediaPortal 1.39 port is released under GNU GPL v3 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Window layouts are maintained by the MediaPortal 1.39 skin projects; the plugin package ships no skin files.
 
 A clean-room AnyCPU world clock plugin for MediaPortal 1. It renders the clock
